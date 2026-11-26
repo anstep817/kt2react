@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "Seaton";
+  src: url("./assets/fonts/Seaton.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ink: #f8f1ff;
+  --bg: #14081f;
+  --card: #241033;
+  --gold: #ffd166;
+  --pink: #ff4d8d;
+  --green: var(--gold);
+  --dim: #6d4d86;
+  --mx-green: var(--gold);
+  --mx-bg: var(--bg);
+  --mx-font: "Trebuchet MS", "Segoe UI", sans-serif;
+
+  font-family: var(--mx-font);
+  color: var(--ink);
+  background-color: var(--bg);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background:
+    linear-gradient(160deg, rgba(255, 77, 141, 0.18), transparent 32%),
+    linear-gradient(320deg, rgba(255, 209, 102, 0.12), transparent 28%),
+    var(--bg);
+  color: var(--ink);
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font-family: inherit;
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}

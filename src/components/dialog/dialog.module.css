@@ -1,0 +1,47 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 2, 14, 0.72);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 100;
+}
+
+.dialog {
+  background: #241033;
+  border-top: 6px solid var(--gold);
+  padding: 22px 22px 28px;
+  width: min(520px, 100%);
+}
+
+.title {
+  margin: 0 0 8px;
+  font-family: "Seaton", "Trebuchet MS", sans-serif;
+  font-size: 32px;
+  color: var(--gold);
+}
+
+.body {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  background: transparent;
+  border: 2px solid var(--pink);
+  color: #fff;
+  padding: 10px 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--pink);
+}

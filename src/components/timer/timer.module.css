@@ -1,0 +1,16 @@
+.timer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  padding: 6px 16px;
+  background: var(--gold);
+  color: #14081f;
+  font-family: "Seaton", "Trebuchet MS", sans-serif;
+  font-size: 34px;
+}
+
+.danger {
+  background: var(--pink);
+  color: #fff;
+}

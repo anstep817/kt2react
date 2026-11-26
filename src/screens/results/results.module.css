@@ -1,0 +1,44 @@
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 18px 26px;
+  background: #1a0b28;
+  border-top: 8px solid var(--gold);
+  border-bottom: 8px solid var(--pink);
+  width: 100%;
+  max-width: 560px;
+}
+
+.title {
+  margin: 0;
+  font-family: "Seaton", "Trebuchet MS", sans-serif;
+  font-size: 40px;
+  color: var(--gold);
+  text-align: center;
+}
+
+.btn {
+  padding: 12px 22px;
+  background: var(--pink);
+  border: 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ff77a8;
+}

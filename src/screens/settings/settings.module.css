@@ -1,0 +1,115 @@
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 16px;
+}
+
+.form {
+  width: min(520px, 100%);
+  background: var(--card);
+  border: 3px solid var(--pink);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.heading {
+  margin: 0;
+  text-align: left;
+  font-family: "Seaton", "Trebuchet MS", sans-serif;
+  font-size: 40px;
+  color: var(--gold);
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: #120818;
+  border-left: 6px solid var(--gold);
+}
+
+.blockHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pink);
+}
+
+.badgeX,
+.badgeO {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  font-weight: 700;
+  color: #14081f;
+}
+
+.badgeX {
+  background: var(--gold);
+}
+
+.badgeO {
+  background: var(--pink);
+  color: #fff;
+}
+
+.textInput {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid #5a3b72;
+  padding: 8px 2px;
+  font-size: 18px;
+}
+
+.textInput:focus {
+  border-bottom-color: var(--gold);
+  outline: none;
+}
+
+.emojis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.emoji {
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  background: #1c0d2a;
+  border: 2px solid #5a3b72;
+  cursor: pointer;
+}
+
+.emojiOn {
+  border-color: var(--gold);
+  background: #3a2148;
+  transform: translateY(-2px);
+}
+
+.submit {
+  margin-top: 6px;
+  padding: 14px;
+  background: var(--gold);
+  border: 0;
+  color: #14081f;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: #ffe08a;
+}

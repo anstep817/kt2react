@@ -1,0 +1,42 @@
+.legend {
+  display: flex;
+  gap: 0;
+  justify-content: center;
+  width: min(360px, 100%);
+}
+
+.legend__item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 8px;
+  background: #241033;
+  border: 2px solid #5a3b72;
+  transition: opacity 0.2s, border-color 0.2s;
+}
+
+.legend__item.dimmed {
+  opacity: 0.28;
+}
+
+.legend__icon {
+  display: none;
+}
+
+.mark {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.legend__name {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  max-width: 12ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
